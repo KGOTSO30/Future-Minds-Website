@@ -1,0 +1,105 @@
+// Function to load about page content
+function loadAboutContent(container) {
+    container.innerHTML = `
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white py-20">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Empowering Mental Wellness</h1>
+                <p class="text-xl max-w-3xl mx-auto">Our mission is to provide accessible, personalized, and effective mental health solutions.</p>
+                <a href="health.html" class="inline-block bg-white text-purple-700 font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition duration-300 mt-8">
+                    Learn More
+                </a>
+            </div>
+        </section>
+        
+        <!-- Our Journey -->
+        <section class="py-16">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="text-3xl font-bold mb-6 text-center">Our Journey</h2>
+                    <div class="bg-white rounded-xl shadow-lg p-8">
+                        <p class="text-gray-600 mb-6">We're passionate about mental wellness and dedicated to making a difference.</p>
+                        <p class="text-gray-600 mb-6">Future Minds was founded on the belief that mental wellness is just as important as physical health. Our team of experts is committed to providing innovative, effective, and accessible mental health solutions.</p>
+                        <p class="text-gray-600">Through our work in design and technology, we aim to create tools and platforms that support mental wellbeing and make help accessible to everyone who needs it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Our Team -->
+        <section class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">Meet the Experts Behind Future Minds</h2>
+                
+                <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="md:flex">
+                        <div class="md:w-1/3 gradient-bg flex items-center justify-center p-8">
+                            <div class="text-center text-white">
+                                <div class="w-32 h-32 rounded-full bg-white flex items-center justify-center mx-auto mb-6">
+                                    <i class="fas fa-user text-purple-600 text-5xl"></i>
+                                </div>
+                                <h3 class="text-2xl font-bold">Sandiswa Mngomezulu</h3>
+                                <p class="opacity-90">Chief Executive Officer</p>
+                            </div>
+                        </div>
+                        <div class="md:w-2/3 p-8">
+                            <h3 class="text-xl font-bold mb-4">Bio</h3>
+                            <p class="text-gray-600 mb-6">Sandiswa is a passionate advocate for mental wellness with over 10 years of experience in the healthcare and technology sectors. She founded Future Minds with the vision of making mental health support accessible to everyone through innovative digital solutions.</p>
+                            <p class="text-gray-600 mb-8">Under her leadership, Future Minds has grown from a small startup to a recognized provider of mental wellness tools and design services.</p>
+                            
+                            <div>
+                                <h4 class="font-bold mb-3">Connect with me:</h4>
+                                <div class="flex space-x-4">
+                                    <a href="https://www.facebook.com/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-facebook text-2xl"></i></a>
+                                    <a href="https://www.instagram.com/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-instagram text-2xl"></i></a>
+                                    <a href="https://www.linkedin.com/in/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-linkedin text-2xl"></i></a>
+                                    <a href="https://twitter.com/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-twitter text-2xl"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Our Values -->
+        <section class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold mb-12 text-center">Our Values</h2>
+                <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">We're guided by a set of core values that shape our approach to mental wellness and our design services.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    ${['Innovation', 'Accessibility', 'Personalization', 'Effectiveness'].map(value => `
+                        <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition duration-300">
+                            <div class="text-purple-600 text-4xl mb-4">
+                                <i class="fas fa-${value === 'Innovation' ? 'lightbulb' : value === 'Accessibility' ? 'universal-access' : value === 'Personalization' ? 'user-cog' : 'chart-line'}"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">${value}</h3>
+                            <p class="text-gray-600">We believe in ${value.toLowerCase()} as a core principle in everything we do, from mental health solutions to design services.</p>
+                        </div>
+                    `).join('')}
+                </div>
+            </div>
+        </section>
+        
+        <!-- Newsletter -->
+        <section class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <div class="max-w-2xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold mb-4">Join Our Community</h2>
+                    <p class="text-gray-600 mb-8">Stay up-to-date with the latest news, resources, and tips on mental wellness and design innovation.</p>
+                    
+                    <form class="bg-white rounded-lg shadow-md p-6">
+                        <h3 class="text-xl font-bold mb-4">Subscribe to Our Newsletter</h3>
+                        <div class="mb-4">
+                            <input type="email" placeholder="Your email address" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+                        </div>
+                        <button type="submit" class="w-full gradient-bg text-white font-bold py-3 px-6 rounded-lg hover:opacity-90 transition duration-300">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    `;
+}
