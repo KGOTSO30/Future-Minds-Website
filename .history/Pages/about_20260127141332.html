@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Future Minds</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo with Image -->
+            <div class="flex items-center">
+                <a href="/index.html" class="flex items-center">
+                    <!-- Logo Image -->
+                    <img 
+                        src="Assets/images/FMLogo.png" 
+                        alt="Future Minds Logo"
+                        class="h-10 w-10 mr-3"  
+                    >
+                    <!-- Logo Text -->
+                    <span class="text-2xl font-bold gradient-text">Future Minds</span>
+                </a>
+            </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300">Home</a>
+                    <a href="services.html" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300">Services</a>
+                    <a href="about.html" class="text-purple-600 font-medium">About</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300">Contact</a>
+                    <a href="portfolio.html" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300">Portfolio</a>
+                    <a href="pricing.html" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300">Pricing</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Home</a>
+                <a href="services.html" class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Services</a>
+                <a href="about.html" class="block py-2 text-purple-600 font-medium">About</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Contact</a>
+                <a href="portfolio.html" class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Portfolio</a>
+                <a href="pricing.html" class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Pricing</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Empowering Mental Wellness</h1>
+            <p class="text-xl max-w-3xl mx-auto">Our mission is to provide accessible, personalized, and effective mental health solutions.</p>
+            <a href="health.html" class="inline-block bg-white text-purple-700 font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition duration-300 mt-8">
+                Learn More
+            </a>
+        </div>
+    </section>
+    
+    <!-- Our Journey -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold mb-6 text-center">Our Journey</h2>
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <p class="text-gray-600 mb-6">We're passionate about mental wellness and dedicated to making a difference.</p>
+                    <p class="text-gray-600 mb-6">Future Minds was founded on the belief that mental wellness is just as important as physical health. Our team of experts is committed to providing innovative, effective, and accessible mental health solutions.</p>
+                    <p class="text-gray-600">Through our work in design and technology, we aim to create tools and platforms that support mental wellbeing and make help accessible to everyone who needs it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Our Team -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">Meet the Experts Behind Future Minds</h2>
+            
+            <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg overflow-hidden">
+                <div class="md:flex">
+                    <div class="md:w-1/3 gradient-bg flex items-center justify-center p-8">
+                        <div class="text-center text-white">
+                            <div class="w-32 h-32 rounded-full bg-white flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-user text-purple-600 text-5xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">Sandiswa Mngomezulu</h3>
+                            <p class="opacity-90">Chief Executive Officer</p>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-8">
+                        <h3 class="text-xl font-bold mb-4">Bio</h3>
+                        <p class="text-gray-600 mb-6">Sandiswa is a passionate advocate for mental wellness with over 10 years of experience in the healthcare and technology sectors. She founded Future Minds with the vision of making mental health support accessible to everyone through innovative digital solutions.</p>
+                        <p class="text-gray-600 mb-8">Under her leadership, Future Minds has grown from a small startup to a recognized provider of mental wellness tools and design services.</p>
+                        
+                        <div>
+                            <h4 class="font-bold mb-3">Connect with me:</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-facebook text-2xl"></i></a>
+                                <a href="https://www.instagram.com/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-instagram text-2xl"></i></a>
+                                <a href="https://www.linkedin.com/in/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-linkedin text-2xl"></i></a>
+                                <a href="https://twitter.com/" class="text-purple-600 hover:text-purple-800"><i class="fab fa-twitter text-2xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Our Values -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-12 text-center">Our Values</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">We're guided by a set of core values that shape our approach to mental wellness and our design services.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Innovation -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center value-card transition duration-300">
+                    <div class="text-purple-600 text-4xl mb-4">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Innovation</h3>
+                    <p class="text-gray-600">We believe in innovation as a core principle in everything we do, from mental health solutions to design services.</p>
+                </div>
+                
+                <!-- Accessibility -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center value-card transition duration-300">
+                    <div class="text-purple-600 text-4xl mb-4">
+                        <i class="fas fa-universal-access"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Accessibility</h3>
+                    <p class="text-gray-600">We strive to make mental health support and design services accessible to everyone, regardless of background or resources.</p>
+                </div>
+                
+                <!-- Personalization -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center value-card transition duration-300">
+                    <div class="text-purple-600 text-4xl mb-4">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Personalization</h3>
+                    <p class="text-gray-600">We understand that every individual and business is unique, and we tailor our solutions to meet specific needs.</p>
+                </div>
+                
+                <!-- Effectiveness -->
+                <div class="bg-white rounded-xl shadow-lg p-6 text-center value-card transition duration-300">
+                    <div class="text-purple-600 text-4xl mb-4">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Effectiveness</h3>
+                    <p class="text-gray-600">We focus on delivering measurable results and positive outcomes for both mental wellness and business growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">Join Our Community</h2>
+                <p class="text-gray-600 mb-8">Stay up-to-date with the latest news, resources, and tips on mental wellness and design innovation.</p>
+                
+                <form class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4">Subscribe to Our Newsletter</h3>
+                    <div class="mb-4">
+                        <input type="email" placeholder="Your email address" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600">
+                    </div>
+                    <button type="submit" class="w-full gradient-bg text-white font-bold py-3 px-6 rounded-lg hover:opacity-90 transition duration-300">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Future Minds</h3>
+                    <p class="text-gray-400 mb-4">Empowering mental wellness through innovative design and technology solutions.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="https://instagram.com" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="https://linkedin.com" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="https://twitter.com" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">About</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-white">Portfolio</a></li>
+                        <li><a href="pricing.html" class="text-gray-400 hover:text-white">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-4">Contact Us</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center"><i class="fas fa-phone mr-3"></i> 083 422 1619</li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3"></i> info@futureminds.com</li>
+                        <li class="flex items-center"><i class="fab fa-whatsapp mr-3"></i> FutureMinds</li>
+                        <li class="flex items-center"><i class="fab fa-instagram mr-3"></i> future_minds21</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Future Minds. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Mobile Menu JavaScript -->
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
