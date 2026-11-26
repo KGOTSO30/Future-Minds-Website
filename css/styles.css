@@ -1,0 +1,103 @@
+@font-face {
+    font-family: 'BentonSans';
+    src: url('/assets/fonts/BentonSans-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BentonSans';
+    src: url('/assets/fonts/BentonSans-Medium.otf') format('opentype');
+    font-weight: 500 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --brand-primary: #667eea;
+    --brand-secondary: #764ba2;
+    --brand-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4, .brand-font {
+    font-family: 'BentonSans', 'Poppins', sans-serif;
+}
+
+.gradient-bg {
+    background: var(--brand-gradient);
+}
+
+.gradient-text {
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.1);
+}
+
+.project-card {
+    transition: opacity 0.25s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+.project-image,
+.project-gallery img {
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image,
+.project-gallery img:hover {
+    transform: scale(1.05);
+}
+
+.filter-btn.active {
+    background: var(--brand-gradient);
+    border-color: transparent;
+    color: #ffffff;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: var(--brand-gradient);
+    color: #ffffff;
+    padding: 4px 16px;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.form-input:focus {
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+.faq-icon {
+    transition: transform 0.25s ease;
+}
+
+.faq-icon.rotate-180 {
+    transform: rotate(180deg);
+}
