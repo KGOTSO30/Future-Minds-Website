@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pricing &amp; Packages | Future Minds</title>
-    <meta name="description" content="Transparent web design, branding, and UI/UX packages from Future Minds—Bronze, Silver, Gold, and custom enterprise solutions.">
+    <meta name="description" content="Transparent web design, branding, and UI/UX packages from Future Minds—Bronze, Silver, Gold, and custom solutions.">
     <meta property="og:title" content="Pricing &amp; Packages | Future Minds">
     <meta property="og:description" content="Choose the right branding, website, or UI/UX package for your business.">
     <meta property="og:type" content="website">
@@ -14,247 +14,210 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
     <script src="/js/main.js" defer></script>
 </head>
-<body class="bg-gray-50 text-gray-900">
-    <!-- Navigation -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
-        <div class="container mx-auto px-4">
+<body class="bg-slate-50 text-slate-900">
+    <nav class="glass-nav sticky top-0 z-50">
+        <div class="container mx-auto px-4 lg:px-8">
             <div class="flex justify-between items-center py-4">
-                <a href="/" class="flex items-center">
-                    <img src="/assets/images/FMLogo.png" alt="Future Minds Logo" class="h-10 w-10 mr-3">
+                <a href="/" class="flex items-center group">
+                    <img src="/assets/images/FMLogo.png" alt="Future Minds Logo" class="h-10 w-10 mr-3 transition-transform duration-300 group-hover:scale-105">
                     <span class="text-2xl font-bold gradient-text brand-font">Future Minds</span>
                 </a>
-
-                <div class="hidden md:flex space-x-8">
-                    <a href="/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Home</a>
-                    <a href="/services/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Services</a>
-                    <a href="/about/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">About</a>
-                    <a href="/portfolio/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Portfolio</a>
-                    <a href="/pricing/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Pricing</a>
-                    <a href="/contact/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Contact</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Home</a>
+                    <a href="/services/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Services</a>
+                    <a href="/about/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">About</a>
+                    <a href="/portfolio/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Portfolio</a>
+                    <a href="/pricing/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Pricing</a>
+                    <a href="/contact/" class="gradient-bg text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-indigo-500/20 hover:opacity-95 transition">Start a Project</a>
                 </div>
-
-                <button id="mobile-menu-button" aria-label="Toggle Menu" class="md:hidden text-gray-700">
-                    <i class="fas fa-bars text-xl"></i>
-                </button>
+                <button id="mobile-menu-button" aria-label="Toggle Menu" class="md:hidden text-slate-700 p-2"><i class="fas fa-bars text-xl"></i></button>
             </div>
-
-            <div id="mobile-menu" class="hidden md:hidden pb-4">
-                <a href="/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Home</a>
-                <a href="/services/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Services</a>
-                <a href="/about/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">About</a>
-                <a href="/portfolio/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Portfolio</a>
-                <a href="/pricing/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Pricing</a>
-                <a href="/contact/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Contact</a>
+            <div id="mobile-menu" class="hidden md:hidden pb-5 border-t border-slate-100 pt-3 space-y-1">
+                <a href="/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Home</a>
+                <a href="/services/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Services</a>
+                <a href="/about/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">About</a>
+                <a href="/portfolio/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Portfolio</a>
+                <a href="/pricing/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Pricing</a>
+                <a href="/contact/" class="mt-3 block text-center gradient-bg text-white font-semibold py-2.5 rounded-lg">Start a Project</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <section class="gradient-bg text-white py-20">
-        <div class="container mx-auto px-4 text-center">
-            <h1 class="text-4xl md:text-5xl font-bold mb-6">Choose the Perfect Package for Your Business</h1>
-            <p class="text-xl max-w-3xl mx-auto opacity-90">Flexible packages designed to launch, refresh, or scale your digital presence</p>
+    <section class="hero-mesh text-white py-20 md:py-24">
+        <div class="container mx-auto px-4 lg:px-8 text-center max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">Transparent Investment</span>
+            <h1 class="text-4xl md:text-5xl font-bold mt-3 mb-6">Packages Built for Every Stage</h1>
+            <p class="text-lg text-slate-300">Clear deliverables, predictable pricing, and flexible custom scopes tailored to your business goals.</p>
         </div>
     </section>
 
-    <!-- Pricing Plans -->
-    <section class="py-16">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <section class="py-20">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch reveal">
                 <!-- Bronze -->
-                <div class="hover-lift bg-white rounded-xl shadow-lg overflow-hidden border-2 border-gray-200 relative">
-                    <div class="bg-gray-100 p-6 text-center">
-                        <h3 class="text-2xl font-bold mb-2">Bronze</h3>
-                        <p class="text-gray-600">Ideal for startups and small businesses launching online</p>
-                    </div>
-                    <div class="p-6">
-                        <div class="text-center mb-8">
-                            <span class="text-4xl font-bold">R5,000</span>
-                            <span class="text-gray-600"> - R10,000</span>
+                <div class="studio-card rounded-2xl p-8 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Starter</span>
+                        <h3 class="text-2xl font-bold mt-1 mb-2">Bronze</h3>
+                        <p class="text-slate-600 text-sm mb-6">Ideal for startups and small businesses launching online.</p>
+                        <div class="pb-6 mb-6 border-b border-slate-100">
+                            <span class="text-3xl font-bold text-slate-900">R5,000</span>
+                            <span class="text-slate-500 text-sm"> – R10,000</span>
                         </div>
-
-                        <ul class="space-y-4 mb-8">
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Logo design</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Business card design</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Social media graphics</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Custom website (up to 5 pages)</li>
-                            <li class="flex items-center text-gray-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Mobile app UI/UX design</span></li>
-                            <li class="flex items-center text-gray-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Brand strategy consultation</span></li>
-                            <li class="flex items-center text-gray-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Ongoing maintenance &amp; support</span></li>
+                        <ul class="space-y-3.5 text-sm mb-8">
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Primary logo design</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Business card design</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Social media starter graphics</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Custom website (up to 5 pages)</li>
+                            <li class="flex items-center text-slate-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Mobile app UI/UX design</span></li>
+                            <li class="flex items-center text-slate-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Brand strategy consultation</span></li>
+                            <li class="flex items-center text-slate-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Ongoing maintenance &amp; support</span></li>
                         </ul>
-
-                        <a href="/contact/" class="block w-full bg-gray-200 text-gray-800 font-bold py-3 px-6 rounded-lg text-center hover:bg-gray-300 transition">
-                            Get Bronze
-                        </a>
                     </div>
+                    <a href="/contact/" class="block w-full bg-slate-900 text-white font-semibold py-3.5 px-6 rounded-xl text-center hover:bg-slate-800 transition">
+                        Choose Bronze
+                    </a>
                 </div>
 
                 <!-- Silver -->
-                <div class="hover-lift bg-white rounded-xl shadow-lg overflow-hidden border-2 border-purple-500 md:scale-105 relative">
+                <div class="bg-white rounded-2xl p-8 border-2 border-indigo-600 shadow-2xl shadow-indigo-500/10 relative flex flex-col justify-between lg:-translate-y-2">
                     <div class="popular-badge">Most Popular</div>
-                    <div class="bg-purple-600 p-6 text-center text-white">
-                        <h3 class="text-2xl font-bold mb-2">Silver</h3>
-                        <p>Built for growing businesses seeking a full digital presence</p>
-                    </div>
-                    <div class="p-6">
-                        <div class="text-center mb-8">
-                            <span class="text-4xl font-bold">R20,000</span>
-                            <span class="text-gray-600"> - R50,000</span>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Growth</span>
+                        <h3 class="text-2xl font-bold mt-1 mb-2">Silver</h3>
+                        <p class="text-slate-600 text-sm mb-6">Built for growing companies seeking a complete digital presence.</p>
+                        <div class="pb-6 mb-6 border-b border-slate-100">
+                            <span class="text-3xl font-bold text-slate-900">R20,000</span>
+                            <span class="text-slate-500 text-sm"> – R50,000</span>
                         </div>
-
-                        <ul class="space-y-4 mb-8">
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Logo design</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Business card design</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Social media graphics</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Custom website (up to 10 pages)</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Mobile app UI/UX design</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Branding &amp; strategy consultation</li>
-                            <li class="flex items-center text-gray-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Ongoing maintenance &amp; support</span></li>
+                        <ul class="space-y-3.5 text-sm mb-8">
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Complete logo &amp; brand kit</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Business card &amp; stationery</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Social media campaign graphics</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Custom website (up to 10 pages)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Mobile app UI/UX design</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Branding &amp; strategy consultation</li>
+                            <li class="flex items-center text-slate-400"><i class="fas fa-times mr-3"></i> <span class="line-through">Ongoing maintenance &amp; support</span></li>
                         </ul>
-
-                        <a href="/contact/" class="block w-full gradient-bg text-white font-bold py-3 px-6 rounded-lg text-center hover:opacity-90 transition">
-                            Get Silver
-                        </a>
                     </div>
+                    <a href="/contact/" class="block w-full gradient-bg text-white font-semibold py-3.5 px-6 rounded-xl text-center shadow-lg shadow-indigo-500/25 hover:opacity-95 transition">
+                        Choose Silver
+                    </a>
                 </div>
 
                 <!-- Gold -->
-                <div class="hover-lift bg-white rounded-xl shadow-lg overflow-hidden border-2 border-yellow-400 relative">
-                    <div class="bg-yellow-50 p-6 text-center">
-                        <h3 class="text-2xl font-bold mb-2">Gold</h3>
-                        <p class="text-gray-600">Comprehensive design, engineering &amp; ongoing support</p>
-                    </div>
-                    <div class="p-6">
-                        <div class="text-center mb-8">
-                            <span class="text-4xl font-bold">R50,000</span>
-                            <span class="text-gray-600"> - R100,000</span>
+                <div class="studio-card rounded-2xl p-8 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Enterprise</span>
+                        <h3 class="text-2xl font-bold mt-1 mb-2">Gold</h3>
+                        <p class="text-slate-600 text-sm mb-6">End-to-end brand engineering, web/app UX &amp; priority support.</p>
+                        <div class="pb-6 mb-6 border-b border-slate-100">
+                            <span class="text-3xl font-bold text-slate-900">R50,000</span>
+                            <span class="text-slate-500 text-sm"> – R100,000</span>
                         </div>
-
-                        <ul class="space-y-4 mb-8">
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Complete brand identity suite</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Corporate stationery &amp; social kit</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Custom website (10+ pages)</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Mobile app UI/UX design</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Branding &amp; strategy consultation</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Ongoing maintenance &amp; priority support</li>
-                            <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Monthly performance reports</li>
+                        <ul class="space-y-3.5 text-sm mb-8">
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Full brand identity &amp; guidelines</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Corporate stationery &amp; social kit</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Custom website (10+ pages)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Mobile app UI/UX design</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Branding &amp; strategy consultation</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Ongoing maintenance &amp; priority support</li>
+                            <li class="flex items-center"><i class="fas fa-check text-emerald-500 mr-3"></i> Monthly performance reports</li>
                         </ul>
-
-                        <a href="/contact/" class="block w-full bg-yellow-400 text-gray-900 font-bold py-3 px-6 rounded-lg text-center hover:bg-yellow-500 transition">
-                            Get Gold
-                        </a>
                     </div>
+                    <a href="/contact/" class="block w-full bg-slate-900 text-white font-semibold py-3.5 px-6 rounded-xl text-center hover:bg-slate-800 transition">
+                        Choose Gold
+                    </a>
                 </div>
             </div>
 
-            <!-- Custom Solutions -->
-            <div class="mt-16 bg-white rounded-xl shadow-lg p-8">
-                <div class="text-center mb-8">
-                    <h2 class="text-3xl font-bold mb-4">Need a Custom Solution?</h2>
-                    <p class="text-gray-600 max-w-2xl mx-auto">We tailor project scopes, timelines, and deliverables around your exact business requirements.</p>
+            <!-- Custom Scope Banner -->
+            <div class="mt-16 hero-mesh rounded-2xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between gap-8 reveal">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">Tailored Engagements</span>
+                    <h2 class="text-2xl md:text-3xl font-bold mt-2 mb-2">Need a Custom Project Scope?</h2>
+                    <p class="text-slate-300 text-sm max-w-xl">We structure milestone-based proposals for schools, NGOs, and growing companies with specific feature requirements.</p>
                 </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-                    <ul class="space-y-3">
-                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Custom scope and milestone schedule</li>
-                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Flexible milestone payment options</li>
-                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Dedicated project lead</li>
-                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-3"></i> Weekly progress previews</li>
-                    </ul>
-
-                    <div class="text-center">
-                        <a href="/contact/" class="inline-block gradient-bg text-white font-bold py-3 px-8 rounded-lg hover:opacity-90 transition">
-                            Request Custom Quote
-                        </a>
-                    </div>
-                </div>
+                <a href="/contact/" class="shrink-0 bg-white text-slate-900 font-semibold py-3.5 px-8 rounded-xl hover:bg-slate-100 transition">
+                    Request Custom Quote
+                </a>
             </div>
         </div>
     </section>
 
     <!-- FAQ -->
-    <section class="py-16 bg-gray-100">
-        <div class="container mx-auto px-4">
-            <h2 class="text-3xl font-bold mb-12 text-center">Frequently Asked Questions</h2>
-
-            <div class="max-w-3xl mx-auto space-y-6">
-                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+    <section class="py-20 bg-white border-t border-slate-200/80">
+        <div class="container mx-auto px-4 lg:px-8 max-w-3xl">
+            <h2 class="text-3xl font-bold mb-10 text-center">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden">
                     <button type="button" class="faq-toggle w-full text-left p-6 flex justify-between items-center focus:outline-none">
-                        <span class="text-lg font-semibold">Can I upgrade my package later?</span>
-                        <i class="fas fa-chevron-down text-purple-600 faq-icon"></i>
+                        <span class="font-semibold">Can I upgrade my package later?</span>
+                        <i class="fas fa-chevron-down text-indigo-600 faq-icon"></i>
                     </button>
-                    <div class="px-6 pb-6 hidden">
-                        <p class="text-gray-600">Yes, you can upgrade your package at any stage as your project requirements expand.</p>
-                    </div>
+                    <div class="px-6 pb-6 hidden text-sm text-slate-600">Yes—you can expand your scope or upgrade tiers at any stage of your project.</div>
                 </div>
-
-                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden">
                     <button type="button" class="faq-toggle w-full text-left p-6 flex justify-between items-center focus:outline-none">
-                        <span class="text-lg font-semibold">What payment methods do you accept?</span>
-                        <i class="fas fa-chevron-down text-purple-600 faq-icon"></i>
+                        <span class="font-semibold">What payment terms do you offer?</span>
+                        <i class="fas fa-chevron-down text-indigo-600 faq-icon"></i>
                     </button>
-                    <div class="px-6 pb-6 hidden">
-                        <p class="text-gray-600">We accept EFT bank transfers and milestone-based project schedules for larger engagements.</p>
-                    </div>
+                    <div class="px-6 pb-6 hidden text-sm text-slate-600">We work with milestone-based EFT schedules (deposit on kickoff, balance on final approval).</div>
                 </div>
-
-                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="bg-slate-50 border border-slate-200 rounded-xl overflow-hidden">
                     <button type="button" class="faq-toggle w-full text-left p-6 flex justify-between items-center focus:outline-none">
-                        <span class="text-lg font-semibold">How quickly can we get started?</span>
-                        <i class="fas fa-chevron-down text-purple-600 faq-icon"></i>
+                        <span class="font-semibold">How quickly can we get started?</span>
+                        <i class="fas fa-chevron-down text-indigo-600 faq-icon"></i>
                     </button>
-                    <div class="px-6 pb-6 hidden">
-                        <p class="text-gray-600">Once your package is confirmed, we schedule a discovery kickoff within 1–2 business days.</p>
-                    </div>
+                    <div class="px-6 pb-6 hidden text-sm text-slate-600">Once your package is confirmed, we schedule a discovery session within 1–2 business days.</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white">
-        <div class="container mx-auto px-4 py-12">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <footer class="bg-[#090d16] text-white border-t border-white/10">
+        <div class="container mx-auto px-4 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
                 <div>
-                    <h3 class="text-2xl font-bold mb-4">Future Minds</h3>
-                    <p class="text-gray-400 mb-4">Crafting impactful digital experiences, modern websites, and distinctive brand identities across South Africa and beyond.</p>
+                    <div class="flex items-center mb-4">
+                        <img src="/assets/images/FMLogo.png" alt="Future Minds Logo" class="h-9 w-9 mr-3">
+                        <h3 class="text-2xl font-bold brand-font">Future Minds</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Crafting impactful digital experiences, modern websites, and distinctive brand identities across South Africa and beyond.</p>
                     <div class="flex space-x-4">
-                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
-                        <a href="https://instagram.com/future_minds21" target="_blank" rel="noopener" aria-label="Instagram" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin text-xl"></i></a>
-                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/future_minds21" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-twitter"></i></a>
                     </div>
                 </div>
-
                 <div>
-                    <h4 class="text-xl font-semibold mb-4">Quick Links</h4>
-                    <ul class="space-y-2">
-                        <li><a href="/" class="text-gray-400 hover:text-white">Home</a></li>
-                        <li><a href="/services/" class="text-gray-400 hover:text-white">Services</a></li>
-                        <li><a href="/about/" class="text-gray-400 hover:text-white">About</a></li>
-                        <li><a href="/portfolio/" class="text-gray-400 hover:text-white">Portfolio</a></li>
-                        <li><a href="/pricing/" class="text-gray-400 hover:text-white">Pricing</a></li>
-                        <li><a href="/contact/" class="text-gray-400 hover:text-white">Contact</a></li>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-300 mb-4">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="/" class="text-slate-400 hover:text-white transition">Home</a></li>
+                        <li><a href="/services/" class="text-slate-400 hover:text-white transition">Services</a></li>
+                        <li><a href="/about/" class="text-slate-400 hover:text-white transition">About</a></li>
+                        <li><a href="/portfolio/" class="text-slate-400 hover:text-white transition">Portfolio</a></li>
+                        <li><a href="/pricing/" class="text-slate-400 hover:text-white transition">Pricing</a></li>
+                        <li><a href="/contact/" class="text-slate-400 hover:text-white transition">Contact</a></li>
                     </ul>
                 </div>
-
                 <div>
-                    <h4 class="text-xl font-semibold mb-4">Contact Us</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li class="flex items-center"><i class="fas fa-phone mr-3"></i> 083 422 1619</li>
-                        <li class="flex items-center"><i class="fas fa-envelope mr-3"></i> info@futuremindssa.co.za</li>
-                        <li class="flex items-center"><i class="fab fa-whatsapp mr-3"></i> FutureMinds</li>
-                        <li class="flex items-center"><i class="fab fa-instagram mr-3"></i> future_minds21</li>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-300 mb-4">Contact</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-center"><i class="fas fa-phone text-indigo-400 mr-3"></i> 083 422 1619</li>
+                        <li class="flex items-center"><i class="fas fa-envelope text-indigo-400 mr-3"></i> info@futuremindssa.co.za</li>
+                        <li class="flex items-center"><i class="fab fa-whatsapp text-indigo-400 mr-3"></i> FutureMinds</li>
+                        <li class="flex items-center"><i class="fab fa-instagram text-indigo-400 mr-3"></i> future_minds21</li>
                     </ul>
                 </div>
             </div>
-
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2026 Future Minds. All rights reserved.</p>
+            <div class="border-t border-white/10 mt-10 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; 2026 Future Minds (Pty) Ltd. All rights reserved.</p>
             </div>
         </div>
     </footer>

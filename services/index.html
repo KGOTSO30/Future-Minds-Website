@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Services | Future Minds</title>
+    <title>Services | Future Minds</title>
     <meta name="description" content="Explore Future Minds' graphic design, web and mobile UI/UX design, custom website development, branding, and brand strategy services.">
     <meta property="og:title" content="Services | Future Minds">
     <meta property="og:description" content="End-to-end design, web development, and branding solutions for modern businesses.">
@@ -14,186 +14,185 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/css/styles.css">
     <script src="/js/main.js" defer></script>
 </head>
-<body class="bg-gray-50 text-gray-900">
-    <!-- Navigation -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
-        <div class="container mx-auto px-4">
+<body class="bg-slate-50 text-slate-900">
+    <nav class="glass-nav sticky top-0 z-50">
+        <div class="container mx-auto px-4 lg:px-8">
             <div class="flex justify-between items-center py-4">
-                <a href="/" class="flex items-center">
-                    <img src="/assets/images/FMLogo.png" alt="Future Minds Logo" class="h-10 w-10 mr-3">
+                <a href="/" class="flex items-center group">
+                    <img src="/assets/images/FMLogo.png" alt="Future Minds Logo" class="h-10 w-10 mr-3 transition-transform duration-300 group-hover:scale-105">
                     <span class="text-2xl font-bold gradient-text brand-font">Future Minds</span>
                 </a>
-
-                <div class="hidden md:flex space-x-8">
-                    <a href="/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Home</a>
-                    <a href="/services/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Services</a>
-                    <a href="/about/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">About</a>
-                    <a href="/portfolio/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Portfolio</a>
-                    <a href="/pricing/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Pricing</a>
-                    <a href="/contact/" data-nav-link class="text-gray-700 hover:text-purple-600 font-medium transition">Contact</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Home</a>
+                    <a href="/services/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Services</a>
+                    <a href="/about/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">About</a>
+                    <a href="/portfolio/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Portfolio</a>
+                    <a href="/pricing/" data-nav-link class="text-slate-600 hover:text-indigo-600 font-medium transition">Pricing</a>
+                    <a href="/contact/" class="gradient-bg text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-indigo-500/20 hover:opacity-95 transition">Start a Project</a>
                 </div>
-
-                <button id="mobile-menu-button" aria-label="Toggle Menu" class="md:hidden text-gray-700">
-                    <i class="fas fa-bars text-xl"></i>
-                </button>
+                <button id="mobile-menu-button" aria-label="Toggle Menu" class="md:hidden text-slate-700 p-2"><i class="fas fa-bars text-xl"></i></button>
             </div>
-
-            <div id="mobile-menu" class="hidden md:hidden pb-4">
-                <a href="/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Home</a>
-                <a href="/services/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Services</a>
-                <a href="/about/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">About</a>
-                <a href="/portfolio/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Portfolio</a>
-                <a href="/pricing/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Pricing</a>
-                <a href="/contact/" data-nav-link class="block py-2 text-gray-700 hover:text-purple-600 font-medium">Contact</a>
+            <div id="mobile-menu" class="hidden md:hidden pb-5 border-t border-slate-100 pt-3 space-y-1">
+                <a href="/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Home</a>
+                <a href="/services/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Services</a>
+                <a href="/about/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">About</a>
+                <a href="/portfolio/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Portfolio</a>
+                <a href="/pricing/" data-nav-link class="block py-2 text-slate-600 hover:text-indigo-600 font-medium">Pricing</a>
+                <a href="/contact/" class="mt-3 block text-center gradient-bg text-white font-semibold py-2.5 rounded-lg">Start a Project</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <section class="gradient-bg text-white py-20">
-        <div class="container mx-auto px-4 text-center">
-            <h1 class="text-4xl md:text-5xl font-bold mb-6">Our Design &amp; Development Services</h1>
-            <p class="text-xl max-w-3xl mx-auto opacity-90">From brand identity to full-scale websites and app interfaces, we build creative solutions engineered for impact.</p>
+    <section class="hero-mesh text-white py-20 md:py-24">
+        <div class="container mx-auto px-4 lg:px-8 text-center max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">Studio Capabilities</span>
+            <h1 class="text-4xl md:text-5xl font-bold mt-3 mb-6">Design &amp; Development Services</h1>
+            <p class="text-lg text-slate-300">From brand identity to full-scale websites and app interfaces, we build creative solutions engineered for measurable impact.</p>
         </div>
     </section>
 
-    <!-- Services Grid -->
-    <section class="py-16">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
-                    <div class="w-14 h-14 gradient-bg text-white rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fas fa-palette"></i>
-                    </div>
+    <section class="py-20">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+                <div class="studio-card rounded-2xl p-8">
+                    <div class="w-12 h-12 gradient-bg text-white rounded-xl flex items-center justify-center text-xl mb-6"><i class="fas fa-palette"></i></div>
                     <h2 class="text-2xl font-bold mb-3">Graphic Design</h2>
-                    <p class="text-gray-600 mb-6">Eye-catching print and digital visuals that communicate your value clearly across every customer touchpoint.</p>
-                    <ul class="space-y-2 text-gray-600 mb-6">
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Social media kits &amp; campaign banners</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Company profiles, flyers &amp; brochures</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Business cards &amp; corporate stationery</li>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Eye-catching print and digital visuals that communicate your value clearly across every customer touchpoint.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Social media kits &amp; campaign banners</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Company profiles, flyers &amp; brochures</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Business cards &amp; corporate stationery</li>
                     </ul>
-                    <a href="/contact/" class="text-purple-600 font-semibold hover:text-purple-800">Request a Quote &rarr;</a>
+                    <a href="/contact/" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800">Request a Quote &rarr;</a>
                 </div>
 
-                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
-                    <div class="w-14 h-14 gradient-bg text-white rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
+                <div class="studio-card rounded-2xl p-8">
+                    <div class="w-12 h-12 gradient-bg text-white rounded-xl flex items-center justify-center text-xl mb-6"><i class="fas fa-laptop-code"></i></div>
                     <h2 class="text-2xl font-bold mb-3">Web &amp; App UI/UX Design</h2>
-                    <p class="text-gray-600 mb-6">User-centered wireframes, interactive prototypes, and clean interfaces designed for intuitive navigation and conversion.</p>
-                    <ul class="space-y-2 text-gray-600 mb-6">
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Responsive web &amp; mobile app UI</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> User journeys &amp; interactive wireframes</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Design systems &amp; reusable components</li>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">User-centered wireframes, interactive prototypes, and clean interfaces designed for intuitive navigation.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Responsive web &amp; mobile app UI</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> User journeys &amp; interactive wireframes</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Design systems &amp; reusable components</li>
                     </ul>
-                    <a href="/contact/" class="text-purple-600 font-semibold hover:text-purple-800">Request a Quote &rarr;</a>
+                    <a href="/contact/" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800">Request a Quote &rarr;</a>
                 </div>
 
-                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
-                    <div class="w-14 h-14 gradient-bg text-white rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fas fa-code"></i>
-                    </div>
+                <div class="studio-card rounded-2xl p-8">
+                    <div class="w-12 h-12 gradient-bg text-white rounded-xl flex items-center justify-center text-xl mb-6"><i class="fas fa-code"></i></div>
                     <h2 class="text-2xl font-bold mb-3">Website Development</h2>
-                    <p class="text-gray-600 mb-6">Fast, accessible, SEO-ready websites built to perform seamlessly on mobile, tablet, and desktop devices.</p>
-                    <ul class="space-y-2 text-gray-600 mb-6">
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Custom business &amp; portfolio websites</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> E-commerce &amp; booking integrations</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Performance, SSL &amp; domain deployment</li>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Fast, accessible, SEO-ready websites built to perform seamlessly across mobile, tablet, and desktop devices.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Custom business &amp; portfolio websites</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> E-commerce &amp; booking integrations</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Performance, SSL &amp; domain deployment</li>
                     </ul>
-                    <a href="/contact/" class="text-purple-600 font-semibold hover:text-purple-800">Request a Quote &rarr;</a>
+                    <a href="/contact/" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800">Request a Quote &rarr;</a>
                 </div>
 
-                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
-                    <div class="w-14 h-14 gradient-bg text-white rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fas fa-bullseye"></i>
-                    </div>
+                <div class="studio-card rounded-2xl p-8">
+                    <div class="w-12 h-12 gradient-bg text-white rounded-xl flex items-center justify-center text-xl mb-6"><i class="fas fa-bullseye"></i></div>
                     <h2 class="text-2xl font-bold mb-3">Branding &amp; Identity</h2>
-                    <p class="text-gray-600 mb-6">Memorable visual identities that give startups, schools, NGOs, and SMEs an unmistakable market presence.</p>
-                    <ul class="space-y-2 text-gray-600 mb-6">
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Primary &amp; secondary logo suites</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Color palettes &amp; typography systems</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Comprehensive brand style guides</li>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Memorable visual identities that give startups, schools, NGOs, and SMEs an unmistakable market presence.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Primary &amp; secondary logo suites</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Color palettes &amp; typography systems</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Comprehensive brand style guides</li>
                     </ul>
-                    <a href="/contact/" class="text-purple-600 font-semibold hover:text-purple-800">Request a Quote &rarr;</a>
+                    <a href="/contact/" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800">Request a Quote &rarr;</a>
                 </div>
 
-                <div class="bg-white rounded-xl shadow-lg p-8 hover-lift">
-                    <div class="w-14 h-14 gradient-bg text-white rounded-xl flex items-center justify-center text-2xl mb-6">
-                        <i class="fas fa-comments"></i>
-                    </div>
+                <div class="studio-card rounded-2xl p-8">
+                    <div class="w-12 h-12 gradient-bg text-white rounded-xl flex items-center justify-center text-xl mb-6"><i class="fas fa-comments"></i></div>
                     <h2 class="text-2xl font-bold mb-3">Brand Consultations</h2>
-                    <p class="text-gray-600 mb-6">Focused strategy sessions to audit your current digital presence and map out high-ROI improvements.</p>
-                    <ul class="space-y-2 text-gray-600 mb-6">
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Website &amp; conversion audits</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Brand positioning &amp; messaging clarity</li>
-                        <li><i class="fas fa-check text-green-500 mr-2"></i> Actionable launch &amp; growth roadmaps</li>
+                    <p class="text-slate-600 mb-6 text-sm leading-relaxed">Focused strategy sessions to audit your digital presence and map out high-ROI improvements.</p>
+                    <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Website &amp; conversion audits</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Brand positioning &amp; messaging clarity</li>
+                        <li><i class="fas fa-check text-emerald-500 mr-2"></i> Actionable launch &amp; growth roadmaps</li>
                     </ul>
-                    <a href="/contact/" class="text-purple-600 font-semibold hover:text-purple-800">Book a Session &rarr;</a>
+                    <a href="/contact/" class="text-indigo-600 font-semibold text-sm hover:text-indigo-800">Book a Session &rarr;</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA -->
-    <section class="py-16 bg-gray-100">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-4">Not Sure Which Service Fits Best?</h2>
-            <p class="text-gray-600 mb-8 max-w-2xl mx-auto">Compare our bundled packages or reach out for a tailored proposal built around your goals and timeline.</p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="/pricing/" class="gradient-bg text-white font-bold py-3 px-8 rounded-lg hover:opacity-90 transition">
-                    Compare Packages
-                </a>
-                <a href="/contact/" class="bg-white text-purple-700 border-2 border-purple-700 font-bold py-3 px-8 rounded-lg hover:bg-purple-50 transition">
-                    Talk to Our Team
-                </a>
+    <!-- Process Section -->
+    <section class="py-20 bg-white border-t border-slate-200/80">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-indigo-600">How We Work</span>
+                <h2 class="text-3xl font-bold mt-2 mb-4">Our 4-Step Delivery Process</h2>
+                <p class="text-slate-600">Clear milestones, transparent feedback loops, and zero guesswork from kickoff to launch.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 reveal">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="text-xs font-bold text-indigo-600">01 / DISCOVERY</span>
+                    <h3 class="text-lg font-bold mt-2 mb-2">Goals &amp; Strategy</h3>
+                    <p class="text-sm text-slate-600">We align on your audience, competitors, deliverables, and launch timeline.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="text-xs font-bold text-indigo-600">02 / DESIGN</span>
+                    <h3 class="text-lg font-bold mt-2 mb-2">Visual Direction &amp; UI</h3>
+                    <p class="text-sm text-slate-600">We craft brand concepts, wireframes, and interactive screens for your review.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="text-xs font-bold text-indigo-600">03 / BUILD</span>
+                    <h3 class="text-lg font-bold mt-2 mb-2">Clean Engineering</h3>
+                    <p class="text-sm text-slate-600">We build fast, responsive code tested across mobile and desktop browsers.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <span class="text-xs font-bold text-indigo-600">04 / LAUNCH</span>
+                    <h3 class="text-lg font-bold mt-2 mb-2">Deploy &amp; Handover</h3>
+                    <p class="text-sm text-slate-600">We configure your domain, SSL, and analytics, then hand over final files.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white">
-        <div class="container mx-auto px-4 py-12">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <footer class="bg-[#090d16] text-white border-t border-white/10">
+        <div class="container mx-auto px-4 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
                 <div>
-                    <h3 class="text-2xl font-bold mb-4">Future Minds</h3>
-                    <p class="text-gray-400 mb-4">Crafting impactful digital experiences, modern websites, and distinctive brand identities across South Africa and beyond.</p>
+                    <div class="flex items-center mb-4">
+                        <img src="/assets/images/FMLogo.png" alt="Future Minds Logo" class="h-9 w-9 mr-3">
+                        <h3 class="text-2xl font-bold brand-font">Future Minds</h3>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">Crafting impactful digital experiences, modern websites, and distinctive brand identities across South Africa and beyond.</p>
                     <div class="flex space-x-4">
-                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
-                        <a href="https://instagram.com/future_minds21" target="_blank" rel="noopener" aria-label="Instagram" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin text-xl"></i></a>
-                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/future_minds21" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter" class="w-9 h-9 rounded-full bg-white/5 flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-600 transition"><i class="fab fa-twitter"></i></a>
                     </div>
                 </div>
-
                 <div>
-                    <h4 class="text-xl font-semibold mb-4">Quick Links</h4>
-                    <ul class="space-y-2">
-                        <li><a href="/" class="text-gray-400 hover:text-white">Home</a></li>
-                        <li><a href="/services/" class="text-gray-400 hover:text-white">Services</a></li>
-                        <li><a href="/about/" class="text-gray-400 hover:text-white">About</a></li>
-                        <li><a href="/portfolio/" class="text-gray-400 hover:text-white">Portfolio</a></li>
-                        <li><a href="/pricing/" class="text-gray-400 hover:text-white">Pricing</a></li>
-                        <li><a href="/contact/" class="text-gray-400 hover:text-white">Contact</a></li>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-300 mb-4">Navigation</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="/" class="text-slate-400 hover:text-white transition">Home</a></li>
+                        <li><a href="/services/" class="text-slate-400 hover:text-white transition">Services</a></li>
+                        <li><a href="/about/" class="text-slate-400 hover:text-white transition">About</a></li>
+                        <li><a href="/portfolio/" class="text-slate-400 hover:text-white transition">Portfolio</a></li>
+                        <li><a href="/pricing/" class="text-slate-400 hover:text-white transition">Pricing</a></li>
+                        <li><a href="/contact/" class="text-slate-400 hover:text-white transition">Contact</a></li>
                     </ul>
                 </div>
-
                 <div>
-                    <h4 class="text-xl font-semibold mb-4">Contact Us</h4>
-                    <ul class="space-y-2 text-gray-400">
-                        <li class="flex items-center"><i class="fas fa-phone mr-3"></i> 083 422 1619</li>
-                        <li class="flex items-center"><i class="fas fa-envelope mr-3"></i> info@futuremindssa.co.za</li>
-                        <li class="flex items-center"><i class="fab fa-whatsapp mr-3"></i> FutureMinds</li>
-                        <li class="flex items-center"><i class="fab fa-instagram mr-3"></i> future_minds21</li>
+                    <h4 class="text-sm font-bold uppercase tracking-wider text-slate-300 mb-4">Contact</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-center"><i class="fas fa-phone text-indigo-400 mr-3"></i> 083 422 1619</li>
+                        <li class="flex items-center"><i class="fas fa-envelope text-indigo-400 mr-3"></i> info@futuremindssa.co.za</li>
+                        <li class="flex items-center"><i class="fab fa-whatsapp text-indigo-400 mr-3"></i> FutureMinds</li>
+                        <li class="flex items-center"><i class="fab fa-instagram text-indigo-400 mr-3"></i> future_minds21</li>
                     </ul>
                 </div>
             </div>
-
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2026 Future Minds. All rights reserved.</p>
+            <div class="border-t border-white/10 mt-10 pt-8 text-center text-sm text-slate-500">
+                <p>&copy; 2026 Future Minds (Pty) Ltd. All rights reserved.</p>
             </div>
         </div>
     </footer>
